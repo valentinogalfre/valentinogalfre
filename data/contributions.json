@@ -2,41 +2,6 @@
   "days": [
     {
       "count": 0,
-      "date": "2025-11-23",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-11-24",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-11-25",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-11-26",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-11-27",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-11-28",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-11-29",
-      "level": 0
-    },
-    {
-      "count": 0,
       "date": "2025-11-30",
       "level": 0
     },
@@ -1851,26 +1816,31 @@
       "level": 1
     },
     {
-      "count": 6,
+      "count": 19,
       "date": "2026-11-28",
+      "level": 1
+    },
+    {
+      "count": 50,
+      "date": "2026-11-29",
       "level": 1
     }
   ],
   "private_share_pct": 88,
   "range": {
-    "end": "2026-11-28",
-    "start": "2025-11-23"
+    "end": "2026-11-29",
+    "start": "2025-11-30"
   },
   "streak": {
-    "current": 14,
+    "current": 15,
     "longest": 24
   },
   "totals": {
-    "active_days": 198,
+    "active_days": 199,
     "active_days_last60": 54,
     "best_day": 303,
-    "last60": 3546,
-    "year": 6613
+    "last60": 3306,
+    "year": 6676
   },
   "username": "valentinogalfre"
 }
