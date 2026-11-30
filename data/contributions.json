@@ -1821,26 +1821,31 @@
       "level": 1
     },
     {
-      "count": 50,
+      "count": 74,
       "date": "2026-11-29",
+      "level": 2
+    },
+    {
+      "count": 10,
+      "date": "2026-11-30",
       "level": 1
     }
   ],
   "private_share_pct": 88,
   "range": {
-    "end": "2026-11-29",
+    "end": "2026-11-30",
     "start": "2025-11-30"
   },
   "streak": {
-    "current": 15,
+    "current": 16,
     "longest": 24
   },
   "totals": {
-    "active_days": 199,
+    "active_days": 200,
     "active_days_last60": 54,
     "best_day": 303,
-    "last60": 3306,
-    "year": 6676
+    "last60": 3120,
+    "year": 6710
   },
   "username": "valentinogalfre"
 }
