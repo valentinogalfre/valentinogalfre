@@ -2,41 +2,6 @@
   "days": [
     {
       "count": 0,
-      "date": "2025-11-30",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-01",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-02",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-03",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-04",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-05",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-06",
-      "level": 0
-    },
-    {
-      "count": 0,
       "date": "2025-12-07",
       "level": 0
     },
@@ -1826,7 +1791,7 @@
       "level": 2
     },
     {
-      "count": 10,
+      "count": 14,
       "date": "2026-11-30",
       "level": 1
     },
@@ -1846,31 +1811,36 @@
       "level": 1
     },
     {
-      "count": 5,
+      "count": 8,
       "date": "2026-12-04",
       "level": 1
     },
     {
-      "count": 0,
+      "count": 1,
       "date": "2026-12-05",
-      "level": 0
+      "level": 1
+    },
+    {
+      "count": 37,
+      "date": "2026-12-06",
+      "level": 1
     }
   ],
   "private_share_pct": 88,
   "range": {
-    "end": "2026-12-05",
-    "start": "2025-11-30"
+    "end": "2026-12-06",
+    "start": "2025-12-07"
   },
   "streak": {
-    "current": 3,
+    "current": 5,
     "longest": 24
   },
   "totals": {
-    "active_days": 203,
-    "active_days_last60": 54,
+    "active_days": 205,
+    "active_days_last60": 55,
     "best_day": 303,
-    "last60": 2866,
-    "year": 6777
+    "last60": 2902,
+    "year": 6822
   },
   "username": "valentinogalfre"
 }
