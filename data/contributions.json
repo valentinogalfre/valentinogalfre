@@ -1836,7 +1836,7 @@
       "level": 1
     },
     {
-      "count": 1,
+      "count": 5,
       "date": "2026-12-16",
       "level": 1
     }
@@ -1854,8 +1854,8 @@
     "active_days": 215,
     "active_days_last60": 56,
     "best_day": 303,
-    "last60": 2260,
-    "year": 7046
+    "last60": 2264,
+    "year": 7050
   },
   "username": "valentinogalfre"
 }
