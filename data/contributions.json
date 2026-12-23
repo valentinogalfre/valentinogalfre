@@ -728,7 +728,7 @@
     {
       "count": 77,
       "date": "2026-05-15",
-      "level": 2
+      "level": 1
     },
     {
       "count": 53,
@@ -898,7 +898,7 @@
     {
       "count": 66,
       "date": "2026-06-18",
-      "level": 2
+      "level": 1
     },
     {
       "count": 59,
@@ -1008,7 +1008,7 @@
     {
       "count": 62,
       "date": "2026-07-10",
-      "level": 2
+      "level": 1
     },
     {
       "count": 18,
@@ -1048,7 +1048,7 @@
     {
       "count": 84,
       "date": "2026-07-18",
-      "level": 2
+      "level": 1
     },
     {
       "count": 9,
@@ -1328,7 +1328,7 @@
     {
       "count": 158,
       "date": "2026-09-12",
-      "level": 3
+      "level": 2
     },
     {
       "count": 3,
@@ -1353,17 +1353,17 @@
     {
       "count": 172,
       "date": "2026-09-17",
-      "level": 3
+      "level": 2
     },
     {
       "count": 135,
       "date": "2026-09-18",
-      "level": 3
+      "level": 2
     },
     {
       "count": 71,
       "date": "2026-09-19",
-      "level": 2
+      "level": 1
     },
     {
       "count": 9,
@@ -1403,7 +1403,7 @@
     {
       "count": 128,
       "date": "2026-09-27",
-      "level": 3
+      "level": 2
     },
     {
       "count": 105,
@@ -1413,7 +1413,7 @@
     {
       "count": 164,
       "date": "2026-09-29",
-      "level": 3
+      "level": 2
     },
     {
       "count": 303,
@@ -1423,12 +1423,12 @@
     {
       "count": 220,
       "date": "2026-10-01",
-      "level": 4
+      "level": 3
     },
     {
       "count": 146,
       "date": "2026-10-02",
-      "level": 3
+      "level": 2
     },
     {
       "count": 0,
@@ -1443,7 +1443,7 @@
     {
       "count": 155,
       "date": "2026-10-05",
-      "level": 3
+      "level": 2
     },
     {
       "count": 20,
@@ -1473,12 +1473,12 @@
     {
       "count": 75,
       "date": "2026-10-11",
-      "level": 2
+      "level": 1
     },
     {
       "count": 255,
       "date": "2026-10-12",
-      "level": 4
+      "level": 3
     },
     {
       "count": 100,
@@ -1488,7 +1488,7 @@
     {
       "count": 237,
       "date": "2026-10-14",
-      "level": 4
+      "level": 3
     },
     {
       "count": 59,
@@ -1503,7 +1503,7 @@
     {
       "count": 91,
       "date": "2026-10-17",
-      "level": 2
+      "level": 1
     },
     {
       "count": 27,
@@ -1523,7 +1523,7 @@
     {
       "count": 61,
       "date": "2026-10-21",
-      "level": 2
+      "level": 1
     },
     {
       "count": 39,
@@ -1598,12 +1598,12 @@
     {
       "count": 81,
       "date": "2026-11-05",
-      "level": 2
+      "level": 1
     },
     {
       "count": 239,
       "date": "2026-11-06",
-      "level": 4
+      "level": 3
     },
     {
       "count": 1,
@@ -1653,7 +1653,7 @@
     {
       "count": 78,
       "date": "2026-11-16",
-      "level": 2
+      "level": 1
     },
     {
       "count": 50,
@@ -1673,12 +1673,12 @@
     {
       "count": 146,
       "date": "2026-11-20",
-      "level": 3
+      "level": 2
     },
     {
       "count": 217,
       "date": "2026-11-21",
-      "level": 4
+      "level": 3
     },
     {
       "count": 102,
@@ -1718,7 +1718,7 @@
     {
       "count": 74,
       "date": "2026-11-29",
-      "level": 2
+      "level": 1
     },
     {
       "count": 14,
@@ -1753,7 +1753,7 @@
     {
       "count": 63,
       "date": "2026-12-06",
-      "level": 2
+      "level": 1
     },
     {
       "count": 38,
@@ -1771,27 +1771,27 @@
       "level": 1
     },
     {
-      "count": 22,
+      "count": 36,
       "date": "2026-12-10",
       "level": 1
     },
     {
-      "count": 10,
+      "count": 12,
       "date": "2026-12-11",
       "level": 1
     },
     {
-      "count": 24,
+      "count": 100,
       "date": "2026-12-12",
-      "level": 1
+      "level": 2
     },
     {
-      "count": 11,
+      "count": 176,
       "date": "2026-12-13",
-      "level": 1
+      "level": 2
     },
     {
-      "count": 24,
+      "count": 35,
       "date": "2026-12-14",
       "level": 1
     },
@@ -1811,46 +1811,51 @@
       "level": 1
     },
     {
-      "count": 63,
+      "count": 170,
       "date": "2026-12-18",
       "level": 2
     },
     {
-      "count": 3,
+      "count": 152,
       "date": "2026-12-19",
-      "level": 1
+      "level": 2
     },
     {
-      "count": 1,
+      "count": 51,
       "date": "2026-12-20",
       "level": 1
     },
     {
-      "count": 21,
+      "count": 143,
       "date": "2026-12-21",
-      "level": 1
+      "level": 2
     },
     {
-      "count": 152,
+      "count": 379,
       "date": "2026-12-22",
-      "level": 3
+      "level": 4
+    },
+    {
+      "count": 10,
+      "date": "2026-12-23",
+      "level": 1
     }
   ],
   "private_share_pct": 88,
   "range": {
-    "end": "2026-12-22",
+    "end": "2026-12-23",
     "start": "2025-12-21"
   },
   "streak": {
-    "current": 21,
+    "current": 22,
     "longest": 24
   },
   "totals": {
-    "active_days": 221,
+    "active_days": 222,
     "active_days_last60": 56,
-    "best_day": 303,
-    "last60": 2238,
-    "year": 7302
+    "best_day": 379,
+    "last60": 3150,
+    "year": 8235
   },
   "username": "valentinogalfre"
 }
